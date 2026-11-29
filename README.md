@@ -1,6 +1,6 @@
 # 📊 Análise Teórica e Experimental de Algoritmos de Ordenação
 
-Estudo comparativo em **C++ (C++17)** sobre o funcionamento, a complexidade assintótica e o desempenho empírico de cinco algoritmos clássicos de ordenação interna: **Insertion Sort**, **Selection Sort**, **Bubble Sort**, **Merge Sort** e **Quick Sort**.
+Estudo comparativo em **C++** sobre o funcionamento, a complexidade assintótica e o desempenho empírico de cinco algoritmos clássicos de ordenação interna: **Insertion Sort**, **Selection Sort**, **Bubble Sort**, **Merge Sort** e **Quick Sort**.
 
 ---
 
