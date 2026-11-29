@@ -22,39 +22,6 @@ Avaliar como diferentes estratégias algorítmicas (métodos simples quadrático
 
 ---
 
-## 🗂️ Estrutura do Repositório
-
-```text
-├── main.cpp          # Implementação dos 5 algoritmos e suíte de benchmark em C++
-├── relatorio.pdf     # Relatório técnico completo com pseudocódigos, gráficos e análise
-└── README.md         # Documentação do projeto
-```
-
----
-
-## ⚙️ Como Compilar e Executar
-
-### Pré-requisitos
-* Compilador C++ com suporte ao padrão **C++17** ou superior (`g++`, `clang++` ou MSVC).
-
-### Compilação e Execução via Terminal
-
-```bash
-# Clonar o repositório
-git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
-cd seu-repositorio
-
-# Compilar (sem otimização, conforme ambiente de teste)
-g++ -std=c++17 -O0 main.cpp -o benchmark
-
-# Executar os experimentos
-./benchmark
-```
-
-> **Nota:** Para testar com otimizações do compilador ativadas, substitua `-O0` por `-O2`.
-
----
-
 ## 🧪 Metodologia Experimental
 
 * **Aferição de Tempo:** Biblioteca padrão `<chrono>` (`std::chrono::high_resolution_clock`), com resultados expressos em **milissegundos (ms)**.
